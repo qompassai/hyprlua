@@ -33,9 +33,7 @@
     <img src="https://img.shields.io/badge/LuaRocks-hyprlua-blue?style=flat-square&logo=lua&logoColor=white" alt="LuaRocks">
   </a>
   <br>
-  <a href="./LICENSES/Apache-2.0.txt">
-    <img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0">
-  </a>
+  <a href="./LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
   <a href="./LICENSES/BSD-3-Clause.txt">
     <img src="https://img.shields.io/badge/Upstream-BSD--3--Clause-lightgrey.svg" alt="Upstream: BSD-3-Clause">
   </a>
@@ -382,3 +380,7 @@ Full license texts are in `LICENSES/Apache-2.0.txt` and `LICENSES/BSD-3-Clause.t
 **A:** The `*.rockspec` is the current canonical manifest used by `luarocks-build-lls-addon` and the LLS addon manager. `config.jsonc` is kept for legacy compatibility with older LLS-Addons tooling. If you are installing manually via `workspace.library`, neither file is required on your end.
 
 </details>
+
+## License
+
+This project is licensed under the [Apache License, Version 2.0](./LICENSE).
