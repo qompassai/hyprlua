@@ -384,3 +384,5 @@ Full license texts are in `LICENSES/Apache-2.0.txt` and `LICENSES/BSD-3-Clause.t
 ## License
 
 This project is licensed under the [Apache License, Version 2.0](./LICENSE).
+
+Vendored third-party components in this repository remain under their own licences, as noted in their respective directories.
